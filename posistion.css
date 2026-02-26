@@ -1,0 +1,33 @@
+
+* {
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+    font-family: "Roboto", serif;
+}
+body{background: black;}
+.maniu{
+    display: flex;
+    width: 80%;
+    font-size: 14px;
+    margin: auto;
+    background-color: white;
+}
+.small_hadding1{
+    font-size: 13.5px;
+    font-weight: 900;
+    color: #EF6273;
+    padding-top: 12px;
+
+}
+.topware{
+    width: 20%;
+    padding: 15px 25px 25px 25px;
+}
+.topware ul{
+    line-height: 25px;
+}
+.border1{
+    border-bottom: 1px solid #EAEAEC;
+   
+}
